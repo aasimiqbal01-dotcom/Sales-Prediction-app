@@ -8,7 +8,7 @@ st.title("📈 Sales Prediction App")
 st.write("Advertising kharcha dalo, Sale ka andaza pao!")
 
 # Data Load
-url = "https://www.kaggle.com/datasets/bumba5341/advertisingcsv"
+url = "https://raw.githubusercontent.com/selva86/datasets/master/Advertising.csv"
 data = pd.read_csv(url)
 
 X = data[['TV', 'Radio', 'Newspaper']]
